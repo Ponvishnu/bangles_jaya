@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="Jasmine Pearl Comb illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF9F5"/>
+      <stop offset="60%" stop-color="#F8E8ED"/>
+      <stop offset="100%" stop-color="#F3E6D8"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9A722B"/>
+      <stop offset="50%" stop-color="#E7CA82"/>
+      <stop offset="100%" stop-color="#B0863B"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="75%" stop-color="#FBF4EE"/>
+      <stop offset="100%" stop-color="#D6C3B7"/>
+    </radialGradient>
+  </defs>
+  <rect width="720" height="900" fill="url(#bg)"/>
+  <circle cx="360" cy="440" r="245" fill="#FFFDF9" opacity="0.65"/>
+  <circle cx="360" cy="440" r="228" fill="none" stroke="#C6A15B" stroke-width="1.5" opacity="0.35"/>
+  <!-- Comb teeth -->
+  <g stroke="url(#gold)" stroke-width="8" stroke-linecap="round">
+    <line x1="220" y1="430" x2="225" y2="610"/>
+    <line x1="258" y1="422" x2="262" y2="620"/>
+    <line x1="296" y1="416" x2="299" y2="628"/>
+    <line x1="334" y1="412" x2="336" y2="632"/>
+    <line x1="372" y1="412" x2="372" y2="632"/>
+    <line x1="410" y1="416" x2="408" y2="628"/>
+    <line x1="448" y1="422" x2="444" y2="620"/>
+    <line x1="486" y1="430" x2="480" y2="610"/>
+  </g>
+  <!-- Crescent gold bridge -->
+  <path d="M195 432 Q360 365 525 432" fill="none" stroke="url(#gold)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Jasmine & pearl floral cluster -->
+  <g stroke="url(#gold)" stroke-width="3">
+    <circle cx="240" cy="390" r="22" fill="url(#pearl)"/>
+    <circle cx="295" cy="355" r="28" fill="url(#pearl)"/>
+    <circle cx="360" cy="340" r="34" fill="url(#pearl)"/>
+    <circle cx="425" cy="355" r="28" fill="url(#pearl)"/>
+    <circle cx="480" cy="390" r="22" fill="url(#pearl)"/>
+    <circle cx="268" cy="348" r="14" fill="#F8E8ED"/>
+    <circle cx="328" cy="322" r="16" fill="#F8E8ED"/>
+    <circle cx="392" cy="322" r="16" fill="#F8E8ED"/>
+    <circle cx="452" cy="348" r="14" fill="#F8E8ED"/>
+    <circle cx="360" cy="340" r="11" fill="#C76B85"/>
+    <circle cx="295" cy="355" r="9" fill="#C76B85"/>
+    <circle cx="425" cy="355" r="9" fill="#C76B85"/>
+  </g>
+</svg>

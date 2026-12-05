@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Jaya Bridal Bangles emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F8E8ED"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9B732D"/>
+      <stop offset="50%" stop-color="#E8CB84"/>
+      <stop offset="100%" stop-color="#B78D41"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#C76B85" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.55"/>
+  <circle cx="60" cy="10" r="3.5" fill="#C6A15B"/>
+  <circle cx="60" cy="110" r="3.5" fill="#C6A15B"/>
+  <text x="60" y="72" text-anchor="middle" font-family="Noto Sans Tamil, Nirmala UI, sans-serif" font-size="42" font-weight="700" fill="#A44A65">ஜ</text>
+</svg>

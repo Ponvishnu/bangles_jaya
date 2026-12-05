@@ -1,0 +1,3 @@
+import { verifyAdminPassword,createSession,clearSession } from '@/lib/auth';import { originAllowed,jsonError,rateLimit } from '@/lib/http';
+export async function POST(request:Request){if(!originAllowed(request))return jsonError('Invalid origin.',403);if(!rateLimit(request,'admin-login',6,300000))return jsonError('Too many attempts. Please wait and try again.',429);const body=await request.json().catch(()=>({}));const pass=String(body.password||'');if(!(await verifyAdminPassword(pass)))return jsonError('The password was not accepted.',401);await createSession({role:'admin'});return Response.json({ok:true})}
+export async function DELETE(request:Request){if(!originAllowed(request))return jsonError('Invalid origin.',403);await clearSession();return Response.json({ok:true})}

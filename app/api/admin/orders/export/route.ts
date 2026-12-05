@@ -1,0 +1,3 @@
+import { getOrders } from '@/lib/data';
+function cell(x:unknown){return `"${String(x??'').replace(/"/g,'""')}"`}
+export async function GET(){const rows=await getOrders();const csv=['id,created_at,customer,phone,email,items,total,discount,payment_method,payment_status,payment_reference,delivery_status,requested_delivery',...rows.map(o=>[o.id,o.createdAt,o.customerName,o.phone,o.email,o.items,o.total,o.discount,o.paymentMethod,o.paymentStatus,o.paymentReference,o.deliveryStatus,o.requestedDelivery].map(cell).join(','))].join('\r\n');return new Response(csv,{headers:{'Content-Type':'text/csv; charset=utf-8','Content-Disposition':'attachment; filename="jaya-orders.csv"'}})}

@@ -1,0 +1,3 @@
+import { ensureDb,db } from '@/lib/db';import { faqs } from '@/lib/db/schema';import { cleanText,jsonError,originAllowed } from '@/lib/http';
+export async function GET(){await ensureDb();return Response.json(await db.select().from(faqs))}
+export async function POST(request:Request){if(!originAllowed(request))return jsonError('Invalid origin.',403);const x=await request.json().catch(()=>null);if(!x?.question||!x?.answer)return jsonError('Question and answer are required.');await ensureDb();const row=await db.insert(faqs).values({question:cleanText(x.question,300),answer:cleanText(x.answer,1000),category:cleanText(x.category,60)||'General',questionTa:cleanText(x.questionTa,300),answerTa:cleanText(x.answerTa,1000)}).returning();return Response.json(row[0],{status:201})}

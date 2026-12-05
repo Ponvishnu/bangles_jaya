@@ -1,0 +1,3 @@
+import { ensureDb,db } from '@/lib/db';import { reviews } from '@/lib/db/schema';import { cleanText,jsonError,originAllowed } from '@/lib/http';
+export async function GET(){await ensureDb();return Response.json(await db.select().from(reviews))}
+export async function POST(request:Request){if(!originAllowed(request))return jsonError('Invalid origin.',403);const x=await request.json().catch(()=>null);if(!x?.author||!x?.text||Number(x.rating)<1||Number(x.rating)>5)return jsonError('Author, review text, and rating are required.');await ensureDb();const row=await db.insert(reviews).values({author:cleanText(x.author,100),rating:Number(x.rating),text:cleanText(x.text,600),isDemo:x.isDemo===false?0:1}).returning();return Response.json(row[0],{status:201})}

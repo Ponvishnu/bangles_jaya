@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="AI Jackpot Stylist Emblem">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A44A65"/>
+      <stop offset="55%" stop-color="#C76B85"/>
+      <stop offset="100%" stop-color="#B9617B"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3DFAC"/>
+      <stop offset="50%" stop-color="#FFF9F5"/>
+      <stop offset="100%" stop-color="#D7B26B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)" stroke="url(#gold)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="43" fill="none" stroke="#FFF9F5" stroke-width="1.3" opacity="0.45"/>
+  <!-- Sparkle / AI Jackpot Star -->
+  <path d="M60 23 L66.5 48.5 L92 55 L66.5 61.5 L60 87 L53.5 61.5 L28 55 L53.5 48.5 Z" fill="url(#gold)"/>
+  <circle cx="85" cy="34" r="4" fill="#FFF9F5"/>
+  <circle cx="35" cy="83" r="3" fill="#F3DFAC"/>
+</svg>
